@@ -60,7 +60,7 @@ docker compose up
 
 ## Docker
 
-Pre-built Docker images are published to GitHub Container Registry on every push to `main`.
+Pre-built Docker images are published to GitHub Container Registry on every push to `dev`.
 
 ### Pull and Run
 
@@ -85,9 +85,8 @@ docker run --rm -p 3000:3000 -e TRANSPORT=sse ghcr.io/alexmakeev/pdf-reporter-mc
 
 | Tag | Description |
 |-----|-------------|
-| `latest` | Latest build from `main` branch |
-| `main` | Same as `latest` |
-| `v1.0.0` | Specific release version |
+| `latest` | Latest build from `dev` branch |
+| `dev` | Same as `latest` |
 | `sha-abc1234` | Specific commit build |
 
 ### Custom Configuration
