@@ -39,7 +39,7 @@ npm run dev
 npm run build && npm start
 
 # Docker (pre-built image)
-docker run --rm -p 3000:3000 -e TRANSPORT=sse ghcr.io/alexmakeev/pdf-reporter-mcp:latest
+docker run --rm -p 3000:3000 -e TRANSPORT=sse ghcr.io/alexmakeev/pdf-reporter-mcp:dev
 
 # Docker (build locally)
 docker compose up
@@ -65,8 +65,8 @@ Pre-built Docker images are published to GitHub Container Registry on every push
 ### Pull and Run
 
 ```bash
-docker pull ghcr.io/alexmakeev/pdf-reporter-mcp:latest
-docker run --rm -p 3000:3000 -e TRANSPORT=sse ghcr.io/alexmakeev/pdf-reporter-mcp:latest
+docker pull ghcr.io/alexmakeev/pdf-reporter-mcp:dev
+docker run --rm -p 3000:3000 -e TRANSPORT=sse ghcr.io/alexmakeev/pdf-reporter-mcp:dev
 ```
 
 ### MCP Client Configuration (Docker)
@@ -85,8 +85,7 @@ docker run --rm -p 3000:3000 -e TRANSPORT=sse ghcr.io/alexmakeev/pdf-reporter-mc
 
 | Tag | Description |
 |-----|-------------|
-| `latest` | Latest build from `dev` branch |
-| `dev` | Same as `latest` |
+| `dev` | Latest build from `dev` branch |
 | `sha-abc1234` | Specific commit build |
 
 ### Custom Configuration
@@ -97,7 +96,7 @@ docker run --rm \
   -e TRANSPORT=sse \
   -e THEME_PRIMARY_COLOR="#E81E63" \
   -v $(pwd)/output:/app/output \
-  ghcr.io/alexmakeev/pdf-reporter-mcp:latest
+  ghcr.io/alexmakeev/pdf-reporter-mcp:dev
 ```
 
 ---
